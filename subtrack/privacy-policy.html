@@ -13,7 +13,7 @@
   <p class="meta">生效日期：2026 年 12 月 14 日 · <a href="#english">English version below</a></p>
 
   <div class="card">
-    <p><strong>简要说明：</strong>SubTrack Studio 不收集、不上传、不出售你的个人数据。没有账号系统，没有广告，没有第三方分析或追踪。你记录的订阅和设置只保存在你的设备上。</p>
+    <p><strong>简要说明：</strong>SubTrack Studio 不收集、不出售你的个人数据。没有账号系统，没有广告，没有第三方分析或追踪。你记录的订阅和设置保存在你的设备上，并通过你的私人 iCloud 在同一 Apple ID 的设备间同步。开发者无法访问你的 iCloud 数据。</p>
   </div>
 
   <h2>1. 我们收集什么</h2>
@@ -27,6 +27,7 @@
 
   <h2>2. 数据保存在哪里</h2>
   <p>你在 App 中录入的订阅信息、提醒设置和外观偏好，通过 Apple 的 SwiftData、UserDefaults 和 App Group 保存在本机。小组件读取同一 App Group 中的本地快照。</p>
+  <p>当你的设备登录 iCloud 时，订阅数据会通过 Apple CloudKit 的私人数据库在你的设备间自动同步。该数据库属于你的 iCloud 账户，开发者无法读取其中的数据。关闭 iCloud 或退出登录后，数据仍保留在本机。</p>
   <p>如果你配对 Apple Watch，iPhone 会通过 WatchConnectivity 将近期续费与月度汇总发送到你的手表。这些数据只在你的两台设备之间传输，不经过开发者服务器。</p>
   <p>CSV 导出只在你主动操作时于本机生成，并通过系统分享面板发送到你选择的位置。</p>
 
@@ -60,7 +61,7 @@
   <h1 id="english" style="font-size:28px">Privacy Policy</h1>
   <p class="meta">Effective date: December 14, 2026</p>
   <div class="card">
-    <p><strong>Summary:</strong> SubTrack Studio does not collect, upload, or sell your personal data. There is no account system, no advertising, and no third-party analytics or tracking. The subscriptions and settings you enter stay on your device.</p>
+    <p><strong>Summary:</strong> SubTrack Studio does not collect or sell your personal data. There is no account system, no advertising, and no third-party analytics or tracking. The subscriptions and settings you enter are stored on your device and synced through your private iCloud across devices signed in to the same Apple ID. The developer cannot access your iCloud data.</p>
   </div>
 
   <h2>1. What we collect</h2>
@@ -74,6 +75,7 @@
 
   <h2>2. Where data is stored</h2>
   <p>Subscription details, reminder settings, and appearance preferences are stored locally using Apple's SwiftData, UserDefaults, and an App Group. The widget reads a local snapshot from the same App Group.</p>
+  <p>When your device is signed in to iCloud, subscription data syncs automatically across your devices through Apple CloudKit's private database. That database belongs to your iCloud account and is not readable by the developer. If you sign out of iCloud, your data remains on your device.</p>
   <p>If you pair an Apple Watch, your iPhone sends upcoming renewals and monthly totals to your watch through WatchConnectivity. This data travels only between your devices, never through a developer server.</p>
   <p>CSV export is generated locally when you request it and is shared only to the destination you choose through the system share sheet.</p>
 
